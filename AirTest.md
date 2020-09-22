@@ -1,1 +1,2 @@
-Welcome to the TestUI wiki!
+UI功能自动化测试
+多方寻找与对比 pywinauto,UIAutomation,UIAutomator,AirTest这几个自动化测试工具，只能Airtest符合多平台都可以使用，其它几个都只是针对单一平台，而且部署繁琐复杂。
