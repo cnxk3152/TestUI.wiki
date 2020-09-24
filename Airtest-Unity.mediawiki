@@ -1,0 +1,8 @@
+Airtest对于Unity Test  
+
+需要下载Airtest SDK
+1、把其中Unity3D文件夹拷贝到项目文件中  
+2、Unity3d中关于GUI的三个文件夹，把不需要的删除，例如，项目用的是UGUI,就要把其余的GUI文件夹删除
+3、然后在项目对象中，增加组件增加脚本pocomanager
+4、打好包后，在AirtestIDE中的poco辅助窗口，选择下拉菜单中的unity,可以查看UI树结构
+ 
