@@ -1,5 +1,6 @@
 Welcome to the TestUI wiki!  
 AirTest需求介绍  
+windows版本，可以直接使用，无需安装 python
 poco辅助窗  
 poco是通过元素本身的属性来定位元素，常用的API如下：  
 attr(‘type’)：提取指定元素属性为type的值  
@@ -14,3 +15,6 @@ swipe：滑动事件，如：swipe([0.2, -0.2], duration=1)以45度角滑动，�
 drag：拖拽事件，如：poco(text=‘需要拖动位置’).drag_to(poco(text=‘目标位置’))  
 focus (local positioning)：局部定位，如：poco(‘控件地址’).focus(‘center’).click()点击控件中间位置  
 wait：等待事件，如：poco(‘控件地址’).wait(2).click() 控件出现就点击，最多等待2秒  
+
+Poco对平台的技持
+Unity,Android,ios,UE4,windows cocos2x等，已验证unity,android,windows<不完善，有些应用不能定位>
