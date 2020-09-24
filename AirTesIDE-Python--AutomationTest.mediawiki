@@ -8,8 +8,9 @@ Python  AutomationTest 布署:
      pywin32  228 
 1、需要先安装
      https://pypi.org/project/opencv-contrib-python/在这个地址手动下载
+     opencv_contrib_python-4.4.0.44-cp38-cp38-win_amd64.whl cp38对应python 3.8
      在cmd中输入如下命令导入已经下载好的whl文件：pip install D:\\opencv-contrib-python 4.4.0.44.whl  
-     opencv-contrib-python 4.4.0.44
+     opencv-contrib-python 4.4.0.44 
 2、再安装   
      airtest 1.1.4   
      pocoUI 1.078
