@@ -1,6 +1,6 @@
 Welcome to the TestUI wiki!  
 AirTest需求介绍  
-windows版本，可以直接使用，无需安装 python
+windows版本，可以直接使用，无需安装 python  
 poco辅助窗  
 poco是通过元素本身的属性来定位元素，常用的API如下：  
 attr(‘type’)：提取指定元素属性为type的值  
