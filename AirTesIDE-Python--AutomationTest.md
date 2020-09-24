@@ -5,7 +5,9 @@ Python  AutomationTest 布署:
   pycharm community edit2020-x64  
      pywinauto 0.6.6  
      pyautoGui 0.9.47    
-     pywin32  228   
+     pywin32  228 
+下面二个包需要先安装  
+     opencv-contrib-python    
      airtest 1.1.4   
      pocoUI 1.078    
 AirTestIDE 1.2.5  
