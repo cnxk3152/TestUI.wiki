@@ -7,7 +7,7 @@ Python  AutomationTest 布署:
      pyautoGui 0.9.47    
      pywin32  228 
 1、需要先安装  
-     opencv-contrib-python 
+     opencv-contrib-python 3.4.2.17
 2、再安装   
      airtest 1.1.4   
      pocoUI 1.078
