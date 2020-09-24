@@ -1,5 +1,6 @@
-Python  AutomationTest 布署  
-windows10平台：  
+Python  AutomationTest 布署:
+
+### windows10平台:   
   python3.8.5    
   pycharm community edit2020-x64  
      pywinauto 0.6.6  
