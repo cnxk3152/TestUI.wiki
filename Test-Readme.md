@@ -49,16 +49,13 @@ LoadRunner：HP提供的性能测试和压力测试工具，可以通过模拟�
 UI层自动化  
 基于UI层的自动化测试框架要复杂得多。在平台类型方面，有Windows，Linux，Android，Ios，Web和最新的applet。以下内容将简要引导您了解主流UI层自动化框架的原理，体系结构和跨平台功能。  
 
-鸦片
 Appium是一个开源的自动化测试工具，支持IOS，Android，Windows和Mac应用程序。  
 
-跨平台  
-Appium可以在OSX，Windows和Linux桌面上运行。  
+跨平台  Appium可以在OSX，Windows和Linux桌面上运行。  
 
-跨语言  
-Appium使用C / S设计模式并扩展了WebDriver协议，因此Client以多种语言实现，例如Python，Java，Js / Nodejs，Ruby，OC，C＃等。  
+跨语言  Appium使用C / S设计模式并扩展了WebDriver协议，因此Client以多种语言实现，例如Python，Java，Js / Nodejs，Ruby，OC，C＃等。  
 
-原理介绍  
+原理介绍    
 Appium的核心是遵循REST设计风格的Web服务器。它将用于接受客户端连接和说明。由于采用了统一的界面设计，因此可以用多种语言来实现客户端。因此，测试人员可以用自己喜欢的语言来实现测试用例。  
 
 服务器收到测试指令后，将其发送到设备。在设备层，使用由设备供应商提供的本机测试框架，例如IOS的XCUITest驱动程序和UIAutomation驱动程序，Android的UIAutomator和UIAutomator2，等等。  
